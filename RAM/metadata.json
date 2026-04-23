@@ -1,0 +1,5 @@
+{
+  "name": "Lumina - Premium Landing Page Generator",
+  "description": "Generate stunning, production-ready landing pages from a simple idea using AI.",
+  "requestFramePermissions": ["microphone"]
+}

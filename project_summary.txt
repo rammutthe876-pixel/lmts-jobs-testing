@@ -1,0 +1,31 @@
+# LUMINA - Premium AI Landing Page Generator
+
+## Project Overview
+Lumina is a state-of-the-art AI-powered landing page builder designed to transform high-level visions into production-ready, aesthetically stunning web architectures in seconds. Built for the next generation of creators, it utilizes advanced LLMs (Gemini 2.0 Flash) to engineer comprehensive, responsive, and interactive landing pages with a focus on "Bento Box" design aesthetics and fluid glassmorphism.
+
+## Key Features
+- **Neural Architect Engine**: Translates user prompts into deep-dive, multi-section HTML/CSS/JS websites using Tailwind CSS.
+- **PowerShell Mode**: A unique terminal-driven interface for developers to refine and manipulate the AI generation via CLI commands.
+- **Micro-Interaction Suite**: Automatically integrates AOS (Animate On Scroll) and Lucide icons for a premium feel.
+- **Adaptive Style Systems**: Supports multiple design paradigms including Modern Dark, Clean Minimal, Neo-Brutalist, and Luxury Gold.
+- **Real-time Streaming**: Renders the website layout in real-time as the AI generates the code.
+- **Voice Intelligence**: Built-in voice recognition for hands-free creative direction.
+
+## Tech Stack
+- **Frontend**: React 19, Vite, Tailwind CSS 4
+- **Animation**: Motion (formerly Framer Motion), AOS
+- **AI Core**: Google Gemini 2.0 Flash (via @google/generative-ai)
+- **Icons**: Lucide React
+- **Theming**: Next Themes
+
+## How to Run Locally
+1. Clone the project files.
+2. Run `npm install` to install dependencies.
+3. Add your Gemini API key to the `.env` file (`VITE_GEMINI_API_KEY`).
+4. Run `npm run dev` to start the local development server.
+5. Access the builder at `http://localhost:3000`.
+
+## Submission Details
+- **Author**: Ram Mutthe
+- **Project Folder Name**: Codenprofit_RamMutthe
+- **Date**: April 13, 2026
